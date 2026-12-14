@@ -1,1 +1,1 @@
-{"canali":[],"scale":2,"frameW":252,"frameH":177,"anchorX":125,"anchorY":113,"frames":1,"team":false,"rects":[0,0,250,176,1,1,0,478,248,147,1,30,0,176,259,153,1,23,0,329,295,149,1,27]}
+{"canali": [], "scale": 2, "frameW": 312, "frameH": 180, "anchorX": 131, "anchorY": 111, "frames": 1, "team": true, "origine": "blender", "rects": [0, 0, 251, 168, 19, 4, 0, 168, 250, 152, 8, 28, 0, 467, 264, 146, 4, 23, 0, 320, 297, 147, 11, 29]}
